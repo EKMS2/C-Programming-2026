@@ -13,12 +13,12 @@ void swap(int* a, int* b)
 
 void selectionSort(int* array, int size)
 {
-	int most, temp;
+	int most;
 	
-	for(int i = 0 ; i < SIZE - 1 ; i++)
+	for(int i = 0 ; i < size - 1 ; i++)
 	{
 		most = i;
-		for(int j = i + 1 ; j < SIZE ; j++)
+		for(int j = i + 1 ; j < size ; j++)
 		{
 			if(array[most] < array[j]) most = j;
 		}
@@ -28,7 +28,7 @@ void selectionSort(int* array, int size)
 
 int main()
 {
-	int number[SIZE], most, temp;
+	int number[SIZE];
 	srand(time(NULL));
 	
 	for(int i = 0 ; i < SIZE ; i++)
